@@ -1,0 +1,47 @@
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+
+# ── Entornos virtuales ────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Variables de entorno (NUNCA commitear .env real) ─────────────
+.env
+!.env.example
+
+# ── PyInstaller ───────────────────────────────────────────────────
+build/
+dist/
+*.spec.bak
+
+# ── Modelo GGUF (demasiado grande para git) ───────────────────────
+engine/models/*.gguf
+engine/models/*.bin
+
+# ── Base de datos vectorial (se regenera con el indexer) ──────────
+engine/vector_db/
+!engine/vector_db/.gitkeep
+
+# ── IDE ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── OS ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── pytest ────────────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
